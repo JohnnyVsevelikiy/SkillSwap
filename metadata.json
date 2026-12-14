@@ -1,0 +1,7 @@
+{
+  "name": "SkillSwap — Платформа взаимного обмена навыками и Банк времени",
+  "description": "Веб-платформа взаимного обмена знаниями (SkillSwap) на Django: банк времени, алгоритм взаимного бартера (Smart Match), чат сообщений, публичные профили преподавателей и транзакционный учет часов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

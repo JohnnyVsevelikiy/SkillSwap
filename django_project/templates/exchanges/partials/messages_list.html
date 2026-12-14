@@ -1,0 +1,27 @@
+{% for msg in chat_messages %}
+    <div class="d-flex mb-3 {% if msg.sender_id == request.user.id %}justify-content-end{% else %}justify-content-start{% endif %}">
+        <div class="{% if msg.sender_id == request.user.id %}chat-bubble-me{% else %}chat-bubble-other{% endif %} shadow-sm">
+            <div class="small fw-semibold mb-1 opacity-75" style="font-size: 0.75rem;">
+                {% if msg.sender_id == request.user.id %}
+                    Вы
+                {% else %}
+                    {{ partner.get_full_name|default:partner.username }}
+                {% endif %}
+                &bull; {{ msg.timestamp|date:"H:i" }}
+                {% if msg.sender_id == request.user.id %}
+                    {% if msg.is_read %}
+                        <i class="bi bi-check2-all ms-1 text-info" title="Прочитано"></i>
+                    {% else %}
+                        <i class="bi bi-check2 ms-1 text-white-50" title="Отправлено"></i>
+                    {% endif %}
+                {% endif %}
+            </div>
+            <div style="word-break: break-word; white-space: pre-wrap;">{{ msg.text }}</div>
+        </div>
+    </div>
+{% empty %}
+    <div class="text-center py-5 text-muted">
+        <i class="bi bi-chat-dots display-4 d-block mb-2 text-muted"></i>
+        Пока нет сообщений. Напишите приветствие, чтобы договориться об уроке или взаимном обмене!
+    </div>
+{% endfor %}

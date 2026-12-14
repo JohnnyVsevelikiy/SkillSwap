@@ -1,0 +1,60 @@
+viewbox 0 0 1100 900
+fill "#FFFFFF" stroke none rectangle 0,0 1100,900
+fill "#F5F5F5" stroke "#000000" stroke-width 2 roundrectangle 270,28 570,80 26,26
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 322,45 'Начало (smart_match_view)'
+stroke "#000000" stroke-width 2 line 420,80 420,118
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,118 415,108 425,108
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 205,118 635,184
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 293,132 'Извлечение ID навыков пользователя:'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 263,155 'my_learn_ids (learn) и my_teach_ids (teach)'
+stroke "#000000" stroke-width 2 line 420,184 420,222
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,222 415,212 425,212
+fill "#FFFFFF" stroke "#000000" stroke-width 2 polygon 420,222 605,272 420,322 235,272
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 322,254 'my_learn_ids и my_teach_ids'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 373,276 'оба не пусты?'
+stroke "#000000" stroke-width 2 line 605,272 820,272
+stroke "#000000" stroke-width 2 line 820,272 820,340
+fill "#000000" stroke "#000000" stroke-width 1 polygon 820,340 815,330 825,330
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 655,247 689,267
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 660,262 'Нет'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 660,340 980,406
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 729,354 'Вывод подсказки заполнить'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 704,377 'навыки «Могу научить» и «Изучаю»'
+stroke "#000000" stroke-width 2 line 420,322 420,370
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,370 415,360 425,360
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 427,335 454,355
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 432,350 'Да'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 185,370 655,444
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 256,388 'ORM-запрос кандидатов с filter() + distinct()'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 209,411 'и prefetch_related(user_skills, teacher_exchanges__review)'
+stroke "#000000" stroke-width 2 line 420,444 420,488
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,488 415,478 425,478
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 185,488 655,558
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 267,504 'Для каждого кандидата: пересечение списков'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 198,527 'they_teach (teach ∩ my_learn) и they_learn (learn ∩ my_teach)'
+stroke "#000000" stroke-width 2 line 420,558 420,598
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,598 415,588 425,588
+fill "#FFFFFF" stroke "#000000" stroke-width 2 polygon 420,598 605,648 420,698 235,648
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 336,630 'they_teach и they_learn'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 387,652 'не пусты?'
+stroke "#000000" stroke-width 2 line 605,648 820,648
+stroke "#000000" stroke-width 2 line 820,648 820,766
+stroke "#000000" stroke-width 2 line 820,766 645,766
+fill "#000000" stroke "#000000" stroke-width 1 polygon 645,766 655,761 655,771
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 625,623 733,643
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 630,638 'Нет (пропуск)'
+stroke "#000000" stroke-width 2 line 420,698 420,735
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,735 415,725 425,725
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 427,705 454,725
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 432,720 'Да'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 195,735 645,799
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 238,748 'Расчёт synergy_score = |they_teach| + |they_learn|'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 234,771 'и сортировка по убыванию synergy_score и avg_rating'
+stroke "#000000" stroke-width 2 line 420,799 420,832
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,832 415,822 425,822
+stroke "#000000" stroke-width 2 line 820,406 1025,406
+stroke "#000000" stroke-width 2 line 1025,406 1025,858
+stroke "#000000" stroke-width 2 line 1025,858 570,858
+fill "#000000" stroke "#000000" stroke-width 1 polygon 570,858 580,853 580,863
+fill "#F5F5F5" stroke "#000000" stroke-width 2 roundrectangle 270,832 570,884 26,26
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 322,849 'Конец (render match.html)'

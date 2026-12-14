@@ -1,0 +1,45 @@
+viewbox 0 0 1360 760
+fill "#FCFBFA" stroke none rectangle 0,0 1360,760
+fill "#4A0A18" stroke "#D4AF37" stroke-width 2 rectangle 0,0 1360,72
+gravity NorthWest fill "#E5C158" stroke none font "DejaVu-Sans-Bold" font-size 19 text 30,26 'SKILLSWAP • ОФИЦИАЛЬНЫЙ АКАДЕМИЧЕСКИЙ ЧАТ'
+fill "#2B050D" stroke "#D4AF37" stroke-width 1.5 roundrectangle 1120,16 1330,56 6,6
+gravity NorthWest fill "#E5C158" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1159,28 'Баланс: 3 Академ. Ч'
+fill "#FFFDF7" stroke "#D4AF37" stroke-width 2 roundrectangle 40,96 360,720 10,10
+fill "#4A0A18" stroke "#D4AF37" stroke-width 1.5 rectangle 40,96 360,144
+gravity NorthWest fill "#E5C158" stroke none font "DejaVu-Sans-Bold" font-size 14 text 129,111 'Диалоги участников'
+fill "#F5E9CE" stroke "#7A1C30" stroke-width 1.5 roundrectangle 55,162 345,230 8,8
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 13.5 text 72,174 'Роберт (Боб) Смит  [Онлайн]'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 12 text 72,200 'Договорились на 18:00 по Meet...'
+fill "#FFFFFF" stroke "#E6D7B8" stroke-width 1 roundrectangle 55,244 345,310 8,8
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 13.5 text 72,256 'Елена Волкова  (1 непроч.)'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 12 text 72,282 'Пришлю макет в Figma вечером'
+fill "#FFFFFF" stroke "#D4AF37" stroke-width 2 roundrectangle 385,96 1320,720 10,10
+fill "#FCF8EE" stroke "#D4AF37" stroke-width 1.5 rectangle 385,96 1320,188
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 15.5 text 410,114 'Диалог: Роберт (Боб) Смит (@bob_english)'
+gravity NorthWest fill "#7A1C30" stroke none font "DejaVu-Sans" font-size 12 text 410,144 'Статус: Подтверждена • Разговорный английский (C2)'
+fill "#7A1C30" stroke "#D4AF37" stroke-width 1.5 roundrectangle 800,110 1030,150 6,6
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 13 text 875,122 'Начать урок'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 10.5 text 786,158 'урок начнется после соглашения двух сторон'
+fill "#2E5E3E" stroke "#D4AF37" stroke-width 1.5 roundrectangle 1050,110 1298,150 6,6
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1090,122 'Урок пройден / Завершить'
+fill "#FBF6EA" stroke "#D6BE8C" stroke-width 1 roundrectangle 420,214 940,278 8,8
+gravity NorthWest fill "#2B2118" stroke none font "DejaVu-Sans" font-size 13 text 438,226 'Боб: Привет! Готов провести практику английского сегодня.'
+gravity NorthWest fill "#7A6855" stroke none font "DejaVu-Sans" font-size 11 text 438,252 '14:10 • Прочитано'
+fill "#7A1C30" stroke "#D4AF37" stroke-width 1 roundrectangle 740,298 1280,362 8,8
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans" font-size 13 text 758,310 'Алиса: Отлично! Подтверждаю, начинаем сессию в чате.'
+gravity NorthWest fill "#E8D2A0" stroke none font "DejaVu-Sans" font-size 11 text 758,336 '14:12 • Доставлено'
+fill "#FFFDF7" stroke "#7A1C30" stroke-width 2 roundrectangle 455,384 1250,634 10,10
+fill "#4A0A18" stroke "#D4AF37" stroke-width 1.5 rectangle 455,384 1250,426
+gravity NorthWest fill "#E5C158" stroke none font "DejaVu-Sans-Bold" font-size 14 text 533,396 'Оценка завершённого урока (необязательный текстовый отзыв)'
+gravity NorthWest fill "#9E7512" stroke none font "DejaVu-Sans-Bold" font-size 16 text 480,442 'Оценка преподавателя:   ★  ★  ★  ★  ★   (5 из 5)'
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 13 text 480,476 'Отзыв (по желанию, можно оставить пустым):'
+fill "#FFFFFF" stroke "#C59B27" stroke-width 1.5 roundrectangle 480,502 1220,560 6,6
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 13 text 496,520 'Очень понятный разбор разговорной лексики и времён!'
+fill "#7A1C30" stroke "#D4AF37" stroke-width 1.5 roundrectangle 480,574 710,616 6,6
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 13 text 537,587 'Сохранить оценку'
+fill "#F5E9CE" stroke "#C59B27" stroke-width 1 roundrectangle 730,574 940,616 6,6
+gravity NorthWest fill "#4A0A18" stroke none font "DejaVu-Sans" font-size 12.5 text 772,587 'Закрыть без отзыва'
+fill "#FCFBFA" stroke "#C59B27" stroke-width 1.5 roundrectangle 410,654 1170,700 8,8
+gravity NorthWest fill "#887766" stroke none font "DejaVu-Sans" font-size 13 text 430,669 'Введите сообщение собеседнику...'
+fill "#7A1C30" stroke "#D4AF37" stroke-width 1.5 roundrectangle 1185,654 1300,700 8,8
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 13 text 1209,669 'Отправить'

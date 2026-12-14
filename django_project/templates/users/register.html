@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Регистрация | SkillSwap (+1 час в подарок){% endblock %}
+
+{% block content %}
+<div class="row justify-content-center py-4">
+    <div class="col-md-6">
+        <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+            <div class="text-center mb-4">
+                <span class="badge bg-warning text-dark px-3 py-1.5 rounded-pill fw-bold mb-2">
+                    <i class="bi bi-gift-fill me-1"></i>+1 приветственный час в Банк Времени
+                </span>
+                <h3 class="fw-bold text-dark mt-1 mb-1">Регистрация в SkillSwap</h3>
+                <p class="text-muted small">Начните учиться и обучать уже сегодня</p>
+            </div>
+
+            <form method="post">
+                {% csrf_token %}
+                {% for field in form %}
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">{{ field.label }}</label>
+                        {{ field }}
+                        {% if field.help_text %}
+                            <div class="form-text small">{{ field.help_text }}</div>
+                        {% endif %}
+                        {% if field.errors %}
+                            <div class="text-danger small mt-1">{{ field.errors }}</div>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+
+                <button type="submit" class="btn btn-primary rounded-pill w-100 py-2.5 fw-semibold mt-3">
+                    Создать аккаунт и получить 1 час
+                </button>
+            </form>
+
+            <div class="text-center mt-4 small text-muted">
+                Уже зарегистрированы? 
+                <a href="{% url 'users:login' %}" class="fw-bold text-primary text-decoration-none">Войти</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

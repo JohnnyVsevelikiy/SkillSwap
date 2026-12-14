@@ -1,0 +1,141 @@
+viewbox 0 0 1460 880
+fill "#FFFFFF" stroke none rectangle 0,0 1460,880
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 35,48 390,273
+fill "#EAEAEA" stroke "#000000" stroke-width 2 rectangle 35,48 390,84
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 114,57 'users_user (Пользователь)'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 45,92 '[PK] id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,92 'INTEGER'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,117 '      username'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,117 'VARCHAR(150)'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,142 '      first_name / last_name'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,142 'VARCHAR(150)'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,167 '      age'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,167 'INTEGER NULL'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,192 '      time_balance'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,192 'INTEGER (>=0)'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,217 '      telegram_contact'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,217 'VARCHAR(100)'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,242 '      bio / avatar'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,242 'TEXT / IMAGE'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 35,345 390,470
+fill "#EAEAEA" stroke "#000000" stroke-width 2 rectangle 35,345 390,381
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 107,354 'skills_category (Категория)'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 45,389 '[PK] id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,389 'INTEGER'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,414 '      name'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,414 'VARCHAR(100)'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,439 '      icon'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,439 'VARCHAR(50)'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 35,540 390,665
+fill "#EAEAEA" stroke "#000000" stroke-width 2 rectangle 35,540 390,576
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 134,549 'skills_skill (Навык)'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 45,584 '[PK] id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,584 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 45,609 '[FK] category_id -> category.id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,609 'INTEGER'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 45,634 '      name'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 276,634 'VARCHAR(150)'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 535,48 935,298
+fill "#EAEAEA" stroke "#000000" stroke-width 2 rectangle 535,48 935,84
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 602,57 'skills_userskill (Компетенции M:N)'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 545,92 '[PK] id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,92 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 545,117 '[FK] user_id -> users_user.id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,117 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 545,142 '[FK] skill_id -> skills_skill.id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,142 'INTEGER'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,167 '      skill_type'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,167 'teach | learn'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,192 '      level'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,192 'beginner..adv'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,217 '      description'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,217 'TEXT'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,242 '      barter_wants'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,242 'VARCHAR(255)'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,267 '      created_at'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,267 'DATETIME'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 535,405 935,655
+fill "#EAEAEA" stroke "#000000" stroke-width 2 rectangle 535,405 935,441
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 602,414 'exchanges_exchangerequest (Заявка)'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 545,449 '[PK] id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,449 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 545,474 '[FK] student_id -> users_user.id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,474 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 545,499 '[FK] teacher_id -> users_user.id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,499 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 545,524 '[FK] skill_id -> skills_skill.id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,524 'INTEGER'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,549 '      status'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,549 'pending..comp'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,574 '      message'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,574 'TEXT'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,599 '      meeting_link'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,599 'URL(200)'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 545,624 '      created_at / updated_at'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 821,624 'DATETIME'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 1070,48 1430,248
+fill "#EAEAEA" stroke "#000000" stroke-width 2 rectangle 1070,48 1430,84
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 1160,57 'exchanges_message (Чат)'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1080,92 '[PK] id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,92 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1080,117 '[FK] sender_id -> users_user.id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,117 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1080,142 '[FK] receiver_id -> users_user.id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,142 'INTEGER'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 1080,167 '      text'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,167 'TEXT'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 1080,192 '      timestamp'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,192 'DATETIME IDX'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 1080,217 '      is_read'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,217 'BOOLEAN IDX'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 1070,405 1430,580
+fill "#EAEAEA" stroke "#000000" stroke-width 2 rectangle 1070,405 1430,441
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 1156,414 'exchanges_review (Отзыв)'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1080,449 '[PK] id'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,449 'INTEGER'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1080,474 '[FK] exchange_id (OneToOne)'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,474 'INTEGER UQ'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 1080,499 '      rating'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,499 'SMALLINT 1..5'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 1080,524 '      comment'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,524 'TEXT'
+gravity NorthWest fill "#222222" stroke none font "Liberation-Mono" font-size 12.5 text 1080,549 '      created_at'
+gravity NorthWest fill "#444444" stroke none font "Liberation-Mono" font-size 11.5 text 1316,549 'DATETIME'
+stroke "#000000" stroke-width 2 line 212,470 212,540
+fill "#000000" stroke "#000000" stroke-width 1 polygon 212,540 207,530 217,530
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 217,487 355,507
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 222,502 '1:N (category_id)'
+stroke "#000000" stroke-width 2 line 390,118 535,118
+fill "#000000" stroke "#000000" stroke-width 1 polygon 535,118 525,123 525,113
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 397,80 505,100
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 402,95 '1:N (user_id)'
+stroke "#000000" stroke-width 2 line 390,610 472,610
+stroke "#000000" stroke-width 2 line 472,610 472,145
+stroke "#000000" stroke-width 2 line 472,145 535,145
+fill "#000000" stroke "#000000" stroke-width 1 polygon 535,145 525,150 525,140
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 400,360 516,380
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 405,375 '1:N (skill_id)'
+stroke "#000000" stroke-width 2 line 390,195 428,195
+stroke "#000000" stroke-width 2 line 428,195 428,490
+stroke "#000000" stroke-width 2 line 428,490 535,490
+fill "#000000" stroke "#000000" stroke-width 1 polygon 535,490 525,495 525,485
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 320,300 487,320
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 325,315 '1:N (student/teacher)'
+stroke "#000000" stroke-width 2 line 390,636 492,636
+stroke "#000000" stroke-width 2 line 492,636 492,540
+stroke "#000000" stroke-width 2 line 492,540 535,540
+fill "#000000" stroke "#000000" stroke-width 1 polygon 535,540 525,545 525,535
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 397,640 513,660
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 402,655 '1:N (skill_id)'
+stroke "#000000" stroke-width 2 line 935,480 1070,480
+fill "#000000" stroke "#000000" stroke-width 1 polygon 1070,480 1060,485 1060,475
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 937,441 1075,461
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 942,456 '1:1 (exchange_id)'
+stroke "#000000" stroke-width 2 line 212,48 212,18
+stroke "#000000" stroke-width 2 line 212,18 995,18
+stroke "#000000" stroke-width 2 line 995,18 995,115
+stroke "#000000" stroke-width 2 line 995,115 1070,115
+fill "#000000" stroke "#000000" stroke-width 1 polygon 1070,115 1060,120 1060,110
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 555,-5 782,15
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 560,10 '1:N (sender_id / receiver_id)'
+gravity NorthWest fill "#333333" stroke none font "DejaVu-Sans" font-size 13 text 35,838 'Обозначения: PK — первичный ключ (Primary Key); FK — внешний ключ (Foreign Key); M:N — связь многие ко многим через промежуточную таблицу.'

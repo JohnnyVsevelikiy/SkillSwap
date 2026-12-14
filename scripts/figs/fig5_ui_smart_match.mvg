@@ -1,0 +1,56 @@
+viewbox 0 0 1360 760
+fill "#FCFBFA" stroke none rectangle 0,0 1360,760
+fill "#4A0A18" stroke "#D4AF37" stroke-width 2 rectangle 0,0 1360,76
+gravity NorthWest fill "#E5C158" stroke none font "DejaVu-Sans-Bold" font-size 21 text 72,25 'SKILLSWAP • АКАДЕМИЯ'
+fill "#8B1A32" stroke "#E5C158" stroke-width 1.5 roundrectangle 400,18 550,58 6,6
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 13 text 435,30 'Smart Match'
+gravity NorthWest fill "#F5E6CA" stroke none font "DejaVu-Sans" font-size 13 text 580,44 'Официальный Чат   Кафедра Учителя   Реестр Сессий   Каталог'
+fill "#2B050D" stroke "#D4AF37" stroke-width 1.5 roundrectangle 1115,18 1330,58 6,6
+gravity NorthWest fill "#E5C158" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1138,30 '3 Академ. Ч • Алиса (#1)'
+fill "#FFFDF7" stroke "#D4AF37" stroke-width 2 roundrectangle 45,100 1315,245 12,12
+fill "#7A1C30" stroke "#C59B27" stroke-width 1 roundrectangle 75,118 505,148 4,4
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 11.5 text 161,126 'УНИВЕРСИТЕТСКИЙ РЕЕСТР ВЗАИМНОГО ПОДБОРА'
+gravity NorthWest fill "#4A0A18" stroke none font "DejaVu-Sans-Bold" font-size 22 text 75,180 'Академический Двунаправленный Бартер Знаний'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 13.5 text 75,215 'Текущий профиль (Алиса Иванова):   [Преподает: Python & Django, Git]   [Изучает: Разговорный английский]'
+fill "#FFFDF9" stroke "#C59B27" stroke-width 2 roundrectangle 45,270 660,720 12,12
+fill "#7A1C30" stroke "#D4AF37" stroke-width 1 roundrectangle 70,290 340,322 5,5
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 12 text 104,299 'Синерджи-Скор: 2 / 100% Бартер'
+gravity NorthWest fill "#8B1A32" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 540,312 'Реестр #002'
+fill "#4A0A18" stroke "#D4AF37" stroke-width 2 roundrectangle 70,342 124,396 27,27
+gravity NorthWest fill "#E5C158" stroke none font "DejaVu-Sans-Bold" font-size 22 text 91,355 'B'
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 15.5 text 142,364 'Роберт (Боб) Смит   [ID: #2]   Возраст: 29 лет'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 12.5 text 142,390 '@bob_english  •  4.8 ★ / 5.0  •  Уроков: 18  •  Telegram: @bob_english'
+fill "#FCF8EE" stroke "#E6D7B8" stroke-width 1.5 roundrectangle 70,418 635,628 8,8
+gravity NorthWest fill "#7A1C30" stroke none font "DejaVu-Sans-Bold" font-size 12 text 90,430 '● ДИСЦИПЛИНЫ ДЛЯ ПОЛУЧЕНИЯ:'
+fill "#FFFDF7" stroke "#D6BE8C" stroke-width 1 roundrectangle 90,452 615,510 6,6
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 13.5 text 105,462 'Разговорный английский (C2)'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 12 text 105,486 '[Продвинутый] Подготовка к IELTS, свободно и без барьера'
+gravity NorthWest fill "#8B1A32" stroke none font "DejaVu-Sans-Bold" font-size 12 text 90,526 '● ДИСЦИПЛИНЫ ДЛЯ ПРЕПОДАВАНИЯ:'
+fill "#FFFDF7" stroke "#D6BE8C" stroke-width 1 roundrectangle 90,548 615,606 6,6
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 13.5 text 105,558 'Python & Django (Junior)'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 12 text 105,582 'Готов обменять на: Продвинутый Python / Разбор Django ORM'
+fill "#7A1C30" stroke "#D4AF37" stroke-width 1.5 roundrectangle 70,648 345,694 8,8
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 13 text 112,663 'Записаться на урок (1 час)'
+fill "#FFFDF7" stroke "#7A1C30" stroke-width 1.5 roundrectangle 360,648 635,694 8,8
+gravity NorthWest fill "#7A1C30" stroke none font "DejaVu-Sans-Bold" font-size 13 text 428,663 'Открыть чат с Бобом'
+fill "#FFFDF9" stroke "#C59B27" stroke-width 2 roundrectangle 700,270 1315,720 12,12
+fill "#7A1C30" stroke "#D4AF37" stroke-width 1 roundrectangle 725,290 995,322 5,5
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 12 text 759,299 'Синерджи-Скор: 2 / 100% Бартер'
+gravity NorthWest fill "#8B1A32" stroke none font "DejaVu-Sans-Bold" font-size 12.5 text 1195,312 'Реестр #003'
+fill "#4A0A18" stroke "#D4AF37" stroke-width 2 roundrectangle 725,342 779,396 27,27
+gravity NorthWest fill "#E5C158" stroke none font "DejaVu-Sans-Bold" font-size 22 text 746,355 'E'
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 15.5 text 797,364 'Елена Волкова   [ID: #3]   Возраст: 27 лет'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 12.5 text 797,390 '@elena_ux  •  4.7 ★ / 5.0  •  Уроков: 12  •  Telegram: @elena_ux'
+fill "#FCF8EE" stroke "#E6D7B8" stroke-width 1.5 roundrectangle 725,418 1290,628 8,8
+gravity NorthWest fill "#7A1C30" stroke none font "DejaVu-Sans-Bold" font-size 12 text 745,430 '● ДИСЦИПЛИНЫ ДЛЯ ПОЛУЧЕНИЯ:'
+fill "#FFFDF7" stroke "#D6BE8C" stroke-width 1 roundrectangle 745,452 1270,510 6,6
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 13.5 text 760,462 'UI/UX Дизайн в Figma'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 12 text 760,486 '[Продвинутый] Автолейауты, компоненты, дизайн-системы'
+gravity NorthWest fill "#8B1A32" stroke none font "DejaVu-Sans-Bold" font-size 12 text 745,526 '● ДИСЦИПЛИНЫ ДЛЯ ПРЕПОДАВАНИЯ:'
+fill "#FFFDF7" stroke "#D6BE8C" stroke-width 1 roundrectangle 745,548 1270,606 6,6
+gravity NorthWest fill "#3B0713" stroke none font "DejaVu-Sans-Bold" font-size 13.5 text 760,558 'Python & Django (Beginner)'
+gravity NorthWest fill "#5C4A3D" stroke none font "DejaVu-Sans" font-size 12 text 760,582 'Готов обменять на: Проектирование backend на Django'
+fill "#7A1C30" stroke "#D4AF37" stroke-width 1.5 roundrectangle 725,648 1000,694 8,8
+gravity NorthWest fill "#FFFFFF" stroke none font "DejaVu-Sans-Bold" font-size 13 text 767,663 'Записаться на урок (1 час)'
+fill "#FFFDF7" stroke "#7A1C30" stroke-width 1.5 roundrectangle 1015,648 1290,694 8,8
+gravity NorthWest fill "#7A1C30" stroke none font "DejaVu-Sans-Bold" font-size 13 text 1079,663 'Открыть чат с Еленой'

@@ -1,0 +1,56 @@
+viewbox 0 0 1100 840
+fill "#FFFFFF" stroke none rectangle 0,0 1100,840
+fill "#F5F5F5" stroke "#000000" stroke-width 2 roundrectangle 260,28 580,78 25,25
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 318,44 'Начало (complete_exchange)'
+stroke "#000000" stroke-width 2 line 420,78 420,114
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,114 415,104 425,104
+fill "#FFFFFF" stroke "#000000" stroke-width 2 polygon 420,114 600,162 420,210 240,162
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 344,154 'status == "accepted"?'
+stroke "#000000" stroke-width 2 line 600,162 840,162
+stroke "#000000" stroke-width 2 line 840,162 840,232
+fill "#000000" stroke "#000000" stroke-width 1 polygon 840,232 835,222 845,222
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 655,137 689,157
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 660,152 'Нет'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 670,232 1010,296
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 782,245 'ValidationError:'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 756,267 'Урок ещё не подтверждён'
+stroke "#000000" stroke-width 2 line 420,210 420,250
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,250 415,240 425,240
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 427,217 454,237
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 432,232 'Да'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 190,250 650,314
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 271,263 'Открытие блока with transaction.atomic():'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 245,285 'select_for_update() на строках student и teacher'
+stroke "#000000" stroke-width 2 line 420,314 420,355
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,355 415,345 425,345
+fill "#FFFFFF" stroke "#000000" stroke-width 2 polygon 420,355 600,403 420,451 240,403
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 325,395 'student.time_balance >= 1?'
+stroke "#000000" stroke-width 2 line 600,403 840,403
+stroke "#000000" stroke-width 2 line 840,403 840,470
+fill "#000000" stroke "#000000" stroke-width 1 polygon 840,470 835,460 845,460
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 655,378 689,398
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 660,393 'Нет'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 670,470 1010,534
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 742,483 'ROLLBACK + ValidationError:'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 734,505 'Недостаточно часов на балансе'
+stroke "#000000" stroke-width 2 line 420,451 420,495
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,495 415,485 425,485
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 427,461 454,481
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 432,476 'Да'
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 210,495 630,559
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 329,508 'student.time_balance -= 1'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 329,530 'teacher.time_balance += 1'
+stroke "#000000" stroke-width 2 line 420,559 420,600
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,600 415,590 425,590
+fill "#FFFFFF" stroke "#000000" stroke-width 2 rectangle 210,600 630,664
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 307,613 'Сохранение в БД (update_fields)'
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans" font-size 13 text 296,635 'self.status = "completed" и COMMIT'
+stroke "#000000" stroke-width 2 line 420,664 420,745
+fill "#000000" stroke "#000000" stroke-width 1 polygon 420,745 415,735 425,735
+stroke "#000000" stroke-width 2 line 1010,264 1048,264
+stroke "#000000" stroke-width 2 line 1048,264 1048,770
+stroke "#000000" stroke-width 2 line 1048,770 580,770
+fill "#000000" stroke "#000000" stroke-width 1 polygon 580,770 590,765 590,775
+stroke "#000000" stroke-width 2 line 1010,502 1048,502
+fill "#F5F5F5" stroke "#000000" stroke-width 2 roundrectangle 260,745 580,795 25,25
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 342,761 'Конец (возврат True)'

@@ -1,0 +1,67 @@
+viewbox 0 0 1360 680
+fill "#FFFFFF" stroke none rectangle 0,0 1360,680
+fill "#FAFAFA" stroke "#000000" stroke-width 2 roundrectangle 55,55 380,300 10,10
+stroke "#000000" stroke-width 1.5 line 55,95 380,95
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 116,66 'Уровень представления (UI)'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 71,105 '• templates/base.html'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 71,131 '• templates/skills/catalog.html'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 71,157 '• templates/exchanges/match.html'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 71,183 '• templates/exchanges/dialog.html'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 71,209 '• templates/users/teacher_profile'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 71,235 '• Bootstrap 5 + HTMX (3s poll)'
+fill "#F2F2F2" stroke "#000000" stroke-width 2 roundrectangle 500,55 860,300 10,10
+stroke "#000000" stroke-width 1.5 line 500,95 860,95
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 574,66 'Маршрутизация и контроллеры'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 516,105 '• skillswap/urls.py (корневой)'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 516,131 '• skills/urls.py -> catalog_view'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 516,157 '• users/urls.py -> teacher_profile'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 516,183 '• exchanges/urls.py ->'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 516,209 '   smart_match_view, dialog_view,'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 516,235 '   complete_exchange_view'
+fill "#FAFAFA" stroke "#000000" stroke-width 2 roundrectangle 985,55 1305,300 10,10
+stroke "#000000" stroke-width 1.5 line 985,95 1305,95
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 1078,66 'Формы и валидация'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 1001,105 '• users/forms.py:'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 1001,131 '   CustomUserCreationForm'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 1001,157 '   UserProfileForm'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 1001,183 '   AddUserSkillForm'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 1001,209 '• clean(): запрет самозаписи'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 1001,235 '• Проверка time_balance >= 1'
+fill "#EFEFEF" stroke "#000000" stroke-width 2 roundrectangle 200,410 660,615 10,10
+stroke "#000000" stroke-width 1.5 line 200,450 660,450
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 258,421 'Уровень бизнес-логики и моделей (Django ORM)'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 216,460 '• users/models.py -> User (time_balance, rating)'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 216,486 '• skills/models.py -> Category, Skill, UserSkill'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 216,512 '• exchanges/models.py -> ExchangeRequest,'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 216,538 '   Review, Message, complete_exchange()'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 216,564 '• @transaction.atomic + select_for_update()'
+fill "#EAEAEA" stroke "#000000" stroke-width 2 roundrectangle 810,410 1220,615 10,10
+stroke "#000000" stroke-width 1.5 line 810,450 1220,450
+gravity NorthWest fill "#000000" stroke none font "DejaVu-Sans-Bold" font-size 14 text 897,421 'Уровень хранения данных (СУБД)'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 826,460 '• SQLite (django_project/db.sqlite3)'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 826,486 '• Индексы timestamp, is_read'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 826,512 '• Ограничения unique_together'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 826,538 '• Каскадное удаление (CASCADE)'
+gravity NorthWest fill "#111111" stroke none font "Liberation-Mono" font-size 12.5 text 826,564 '• Медиа-файлы: static/ и media/'
+stroke "#000000" stroke-width 2 line 380,145 500,145
+fill "#000000" stroke "#000000" stroke-width 1 polygon 500,145 490,150 490,140
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 387,119 480,139
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 392,134 'HTTP / HTMX'
+stroke "#000000" stroke-width 2 line 500,205 380,205
+fill "#000000" stroke "#000000" stroke-width 1 polygon 380,205 390,200 390,210
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 385,217 508,237
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 390,232 'HTML / Partials'
+stroke "#000000" stroke-width 2 line 860,175 985,175
+fill "#000000" stroke "#000000" stroke-width 1 polygon 985,175 975,180 975,170
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 867,148 983,168
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 872,163 'POST / clean()'
+stroke "#000000" stroke-width 2 line 680,300 680,360
+stroke "#000000" stroke-width 2 line 680,360 430,360
+stroke "#000000" stroke-width 2 line 430,360 430,410
+fill "#000000" stroke "#000000" stroke-width 1 polygon 430,410 425,400 435,400
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 460,333 613,353
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 465,348 'QuerySet / Prefetch'
+stroke "#000000" stroke-width 2 line 660,512 810,512
+fill "#000000" stroke "#000000" stroke-width 1 polygon 810,512 800,517 800,507
+fill "#FFFFFF" stroke "#FFFFFF" stroke-width 0 rectangle 670,483 786,503
+gravity NorthWest fill "#111111" stroke none font "DejaVu-Sans" font-size 12.5 text 675,498 'SQL + Row Lock'

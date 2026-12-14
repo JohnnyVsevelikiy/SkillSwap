@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Вход в систему | SkillSwap{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center py-5">
+    <div class="col-md-5">
+        <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+            <div class="text-center mb-4">
+                <i class="bi bi-box-arrow-in-right text-primary display-5"></i>
+                <h3 class="fw-bold text-dark mt-2 mb-1">Вход в SkillSwap</h3>
+                <p class="text-muted small">Войдите, чтобы продолжить обмен знаниями и чат</p>
+            </div>
+
+            <form method="post">
+                {% csrf_token %}
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Логин (Имя пользователя)</label>
+                    <input type="text" name="username" class="form-control rounded-3" required autofocus placeholder="username">
+                </div>
+                <div class="mb-4">
+                    <label class="form-label fw-semibold">Пароль</label>
+                    <input type="password" name="password" class="form-control rounded-3" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn btn-primary rounded-pill w-100 py-2.5 fw-semibold">
+                    Войти в аккаунт
+                </button>
+            </form>
+
+            <div class="text-center mt-4 small text-muted">
+                Еще нет аккаунта? 
+                <a href="{% url 'users:register' %}" class="fw-bold text-primary text-decoration-none">Зарегистрироваться (+1 час)</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

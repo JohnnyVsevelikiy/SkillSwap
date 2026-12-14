@@ -1,0 +1,242 @@
+{% extends "base.html" %}
+
+{% block title %}Мои обмены и уроки | SkillSwap{% endblock %}
+
+{% block content %}
+<div class="d-flex align-items-center justify-content-between mb-4">
+    <div>
+        <h2 class="fw-bold text-dark mb-1">Мои обучающие сессии</h2>
+        <p class="text-muted mb-0">Управление уроками в рамках Банка Времени (Time Banking)</p>
+    </div>
+    <div class="d-flex align-items-center gap-2">
+        <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fs-6 fw-bold">
+            <i class="bi bi-clock-history me-1"></i>Ваш баланс: {{ user.time_balance }} ч
+        </span>
+    </div>
+</div>
+
+<!-- Вкладки: Как ученик / Как преподаватель -->
+<ul class="nav nav-pills mb-4 gap-2" id="exchangesTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+        <button class="nav-link active rounded-pill px-4 fw-semibold" id="student-tab" data-bs-toggle="pill" data-bs-target="#student-content" type="button" role="tab">
+            <i class="bi bi-mortarboard me-2"></i>Я учусь ({{ as_student.count }})
+        </button>
+    </li>
+    <li class="nav-item" role="presentation">
+        <button class="nav-link rounded-pill px-4 fw-semibold" id="teacher-tab" data-bs-toggle="pill" data-bs-target="#teacher-content" type="button" role="tab">
+            <i class="bi bi-person-video3 me-2"></i>Я преподаю ({{ as_teacher.count }})
+        </button>
+    </li>
+</ul>
+
+<div class="tab-content" id="exchangesTabContent">
+    <!-- Вкладка: Я ученик -->
+    <div class="tab-pane fade show active" id="student-content" role="tabpanel">
+        {% if as_student %}
+            <div class="row g-4">
+                {% for item in as_student %}
+                    <div class="col-lg-6">
+                        <div class="card card-skill h-100 p-4 bg-white border">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <span class="badge bg-light text-muted border mb-1">Заявка #{{ item.id }}</span>
+                                    <h5 class="fw-bold text-dark mb-0">Навык: {{ item.skill.name }}</h5>
+                                    <div class="text-muted small">Категория: {{ item.skill.category.name }}</div>
+                                </div>
+                                <div>
+                                    {% if item.status == 'pending' %}
+                                        <span class="badge bg-warning-subtle text-warning border border-warning-subtle rounded-pill px-3 py-1.5 fw-semibold">
+                                            <i class="bi bi-hourglass-split me-1"></i>Ожидает
+                                        </span>
+                                    {% elif item.status == 'accepted' %}
+                                        <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill px-3 py-1.5 fw-semibold">
+                                            <i class="bi bi-check-circle me-1"></i>Подтвержден
+                                        </span>
+                                    {% elif item.status == 'completed' %}
+                                        <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill px-3 py-1.5 fw-semibold">
+                                            <i class="bi bi-check2-all me-1"></i>Завершен (-1 ч)
+                                        </span>
+                                    {% else %}
+                                        <span class="badge bg-secondary-subtle text-secondary rounded-pill px-3 py-1.5">Отменен</span>
+                                    {% endif %}
+                                </div>
+                            </div>
+
+                            <!-- Преподаватель -->
+                            <div class="d-flex align-items-center gap-3 p-3 bg-light rounded-3 mb-3 border">
+                                <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold" style="width: 44px; height: 44px;">
+                                    {{ item.teacher.username|slice:":1"|upper }}
+                                </div>
+                                <div>
+                                    <div class="fw-bold text-dark">
+                                        <a href="{% url 'users:teacher_profile' item.teacher.id %}" class="text-decoration-none text-dark">
+                                            Преподаватель: {{ item.teacher.get_full_name|default:item.teacher.username }}
+                                        </a>
+                                    </div>
+                                    <div class="text-muted small">@{{ item.teacher.username }} {% if item.teacher.telegram_contact %}&bull; {{ item.teacher.telegram_contact }}{% endif %}</div>
+                                </div>
+                            </div>
+
+                            <!-- Сообщение и ссылка -->
+                            <p class="text-secondary small mb-2"><strong>Ваше сообщение:</strong> {{ item.message }}</p>
+                            {% if item.meeting_link %}
+                                <div class="mb-3">
+                                    <a href="{{ item.meeting_link }}" target="_blank" class="btn btn-sm btn-outline-success rounded-pill px-3">
+                                        <i class="bi bi-camera-video me-1"></i>Присоединиться к онлайн-встрече
+                                    </a>
+                                </div>
+                            {% endif %}
+
+                            <!-- Кнопки действий -->
+                            <div class="d-flex flex-wrap gap-2 mt-auto pt-3 border-top">
+                                <a href="{% url 'exchanges:dialog' item.teacher.id %}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                                    <i class="bi bi-chat-dots me-1"></i>Чат с учителем
+                                </a>
+
+                                {% if item.status == 'accepted' %}
+                                    <form method="post" action="{% url 'exchanges:complete_exchange' item.id %}" class="d-inline">
+                                        {% csrf_token %}
+                                        <button type="submit" class="btn btn-success btn-sm rounded-pill px-3 fw-semibold" onclick="return confirm('Подтвердить завершение урока? С вашего баланса будет списан 1 час и переведен учителю.')">
+                                            <i class="bi bi-check-lg me-1"></i>Подтвердить завершение (перевести 1 час)
+                                        </button>
+                                    </form>
+                                {% endif %}
+
+                                {% if item.status == 'completed' %}
+                                    {% if not item.review %}
+                                        <button class="btn btn-warning btn-sm rounded-pill px-3 fw-semibold text-dark" data-bs-toggle="modal" data-bs-target="#reviewModal{{ item.id }}">
+                                            <i class="bi bi-star-fill me-1"></i>Оставить отзыв
+                                        </button>
+                                    {% else %}
+                                        <span class="badge bg-light text-muted border p-2 rounded-pill">
+                                            <i class="bi bi-star-fill text-warning me-1"></i>Ваш отзыв: {{ item.review.rating }}/5★
+                                        </span>
+                                    {% endif %}
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Модальное окно отзыва -->
+                    {% if item.status == 'completed' and not item.review %}
+                    <div class="modal fade" id="reviewModal{{ item.id }}" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content rounded-4 border-0 shadow">
+                                <div class="modal-header border-0 pb-0">
+                                    <h5 class="modal-title fw-bold">Оставить отзыв о преподавателе {{ item.teacher.username }}</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+                                <form method="post" action="{% url 'exchanges:add_review' item.id %}">
+                                    {% csrf_token %}
+                                    <div class="modal-body py-3">
+                                        <div class="mb-3">
+                                            <label class="form-label fw-semibold">Ваша оценка (1-5 звезд):</label>
+                                            <select name="rating" class="form-select rounded-3" required>
+                                                <option value="5">⭐⭐⭐⭐⭐ 5 — Превосходно, очень полезный урок</option>
+                                                <option value="4">⭐⭐⭐⭐ 4 — Хорошо, всё понятно</option>
+                                                <option value="3">⭐⭐⭐ 3 — Нормально, но были шероховатости</option>
+                                                <option value="2">⭐⭐ 2 — Не совсем оправдало ожидания</option>
+                                                <option value="1">⭐ 1 — Плохо</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label fw-semibold">Текст отзыва:</label>
+                                            <textarea name="comment" class="form-control rounded-3" rows="3" required placeholder="Опишите, как прошло занятие, что больше всего понравилось..."></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="modal-footer border-0 pt-0">
+                                        <button type="button" class="btn btn-light rounded-pill px-4" data-bs-dismiss="modal">Отмена</button>
+                                        <button type="submit" class="btn btn-primary rounded-pill px-4 fw-semibold">Опубликовать отзыв</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="text-center py-5 bg-white rounded-4 border p-4">
+                <i class="bi bi-backpack display-4 text-muted d-block mb-3"></i>
+                <h5>Вы пока не записались ни на один урок</h5>
+                <p class="text-muted small mb-3">Найдите интересующий навык в каталоге или воспользуйтесь Smart Match для взаимного обмена.</p>
+                <a href="{% url 'skills:catalog' %}" class="btn btn-primary rounded-pill px-4">Выбрать навык</a>
+            </div>
+        {% endif %}
+    </div>
+
+    <!-- Вкладка: Я преподаватель -->
+    <div class="tab-pane fade" id="teacher-content" role="tabpanel">
+        {% if as_teacher %}
+            <div class="row g-4">
+                {% for item in as_teacher %}
+                    <div class="col-lg-6">
+                        <div class="card card-skill h-100 p-4 bg-white border">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <span class="badge bg-light text-muted border mb-1">Запрос #{{ item.id }}</span>
+                                    <h5 class="fw-bold text-dark mb-0">Урок по навыку: {{ item.skill.name }}</h5>
+                                </div>
+                                <div>
+                                    {% if item.status == 'pending' %}
+                                        <span class="badge bg-warning-subtle text-warning border border-warning-subtle rounded-pill px-3 py-1.5 fw-semibold">Ожидает ответа</span>
+                                    {% elif item.status == 'accepted' %}
+                                        <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill px-3 py-1.5 fw-semibold">Подтвержден вами</span>
+                                    {% elif item.status == 'completed' %}
+                                        <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill px-3 py-1.5 fw-semibold">Успешно проведен (+1 ч)</span>
+                                    {% else %}
+                                        <span class="badge bg-secondary-subtle text-secondary rounded-pill px-3 py-1.5">Отменен</span>
+                                    {% endif %}
+                                </div>
+                            </div>
+
+                            <!-- Ученик -->
+                            <div class="d-flex align-items-center gap-3 p-3 bg-light rounded-3 mb-3 border">
+                                <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center fw-bold" style="width: 44px; height: 44px;">
+                                    {{ item.student.username|slice:":1"|upper }}
+                                </div>
+                                <div>
+                                    <div class="fw-bold text-dark">Ученик: {{ item.student.get_full_name|default:item.student.username }}</div>
+                                    <div class="text-muted small">@{{ item.student.username }} &bull; Баланс: {{ item.student.time_balance }} ч</div>
+                                </div>
+                            </div>
+
+                            <p class="text-secondary small mb-3"><strong>Запрос от ученика:</strong> {{ item.message }}</p>
+
+                            <!-- Кнопки действий учителя -->
+                            <div class="d-flex flex-wrap gap-2 mt-auto pt-3 border-top">
+                                <a href="{% url 'exchanges:dialog' item.student.id %}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                                    <i class="bi bi-chat-dots me-1"></i>Чат с учеником
+                                </a>
+
+                                {% if item.status == 'pending' %}
+                                    <form method="post" action="{% url 'exchanges:accept_exchange' item.id %}" class="d-inline">
+                                        {% csrf_token %}
+                                        <button type="submit" class="btn btn-primary btn-sm rounded-pill px-3 fw-semibold">
+                                            <i class="bi bi-check-lg me-1"></i>Подтвердить проведение урока
+                                        </button>
+                                    </form>
+                                {% elif item.status == 'accepted' %}
+                                    <form method="post" action="{% url 'exchanges:complete_exchange' item.id %}" class="d-inline">
+                                        {% csrf_token %}
+                                        <button type="submit" class="btn btn-success btn-sm rounded-pill px-3 fw-semibold" onclick="return confirm('Подтвердить успешное завершение урока и зачисление 1 часа на ваш баланс?')">
+                                            <i class="bi bi-check-circle me-1"></i>Завершить сессию (+1 час в Банк)
+                                        </button>
+                                    </form>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="text-center py-5 bg-white rounded-4 border p-4">
+                <i class="bi bi-mortarboard display-4 text-muted d-block mb-3"></i>
+                <h5>У вас пока нет входящих заявок на уроки</h5>
+                <p class="text-muted small mb-3">Укажите в профиле навыки, которыми вы владеете, чтобы ученики могли вас найти.</p>
+                <a href="{% url 'users:profile' %}" class="btn btn-primary rounded-pill px-4">Добавить навыки в профиль</a>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

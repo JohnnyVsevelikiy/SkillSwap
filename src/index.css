@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Lora', 'Georgia', serif;
+    background-color: #fcfbfa;
+    color: #1e1810;
+    letter-spacing: -0.005em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', 'Cormorant Garamond', 'Georgia', serif;
+    letter-spacing: 0.02em;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', 'Georgia', serif;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', 'Georgia', serif;
+}
+
+.font-lora {
+  font-family: 'Lora', 'Georgia', serif;
+}
+
+/* Double gold border utility */
+.academic-gold-border {
+  border: 1px solid #d4af37;
+  outline: 1px solid #c59b27;
+  outline-offset: -4px;
+}
+
+.gold-accent-gradient {
+  background: linear-gradient(135deg, #dfb743 0%, #c59b27 50%, #9e7512 100%);
+}
+
+.burgundy-gradient {
+  background: linear-gradient(135deg, #5c0d1e 0%, #7a1c30 50%, #420814 100%);
+}
+
+.parchment-card {
+  background-color: #fffdf9;
+  border: 1px solid #e6d7b8;
+  box-shadow: 0 4px 20px -2px rgba(82, 13, 27, 0.06), 0 2px 6px -1px rgba(197, 155, 39, 0.1);
+}
+
+/* Custom scrollbars for academic white/gold/burgundy theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7f2e7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c59b27;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7a1c30;
+}
