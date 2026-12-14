@@ -22,6 +22,8 @@ import {
   Copy
 } from 'lucide-react';
 import { findSmartMatches, transferTimeHour, UserProfile } from './smart_match';
+import logoCrestUrl from './assets/images/university_logo_crest_1794471197356.jpg';
+import universityBgUrl from './assets/images/university_background_1794471198179.jpg';
 
 // Seed demo users matching Django seed data
 interface MockUser extends UserProfile {
@@ -974,8 +976,8 @@ class ExchangeRequest(models.Model):
     }
   };
 
-  const LOGO_CREST_PATH = '/src/assets/images/university_logo_crest_1794471197356.jpg';
-  const UNIVERSITY_BG_PATH = '/src/assets/images/university_background_1794471198179.jpg';
+  const LOGO_CREST_PATH = logoCrestUrl;
+  const UNIVERSITY_BG_PATH = universityBgUrl;
 
   const catalogCategories = ['Все', ...Array.from(new Set(users.flatMap((u) => u.teaches.map((t) => t.category))))];
 

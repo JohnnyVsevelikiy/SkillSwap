@@ -4,6 +4,7 @@ import {
   renderSkillSwapDbSchemaDataUrl,
   renderSmartMatchDiagramDataUrl,
 } from './skillswapDiagramRenderer';
+import logoCrestUrl from '../assets/images/university_logo_crest_1794471197356.jpg';
 
 const COLORS = {
   bg: 'FCFBFA',
@@ -227,7 +228,7 @@ export async function createSkillSwapPresentation(): Promise<PptxGenJS> {
   pptx.title = 'Презентация проекта SkillSwap';
 
   const TOTAL_SLIDES = 12;
-  const crestDataUrl = await loadImageAsDataUrl('/src/assets/images/university_logo_crest_1794471197356.jpg');
+  const crestDataUrl = await loadImageAsDataUrl(logoCrestUrl);
   const dbSchemaUrl = renderSkillSwapDbSchemaDataUrl();
   const smartMatchUrl = renderSmartMatchDiagramDataUrl();
   const atomicFlowUrl = renderAtomicTimeFlowDataUrl();
