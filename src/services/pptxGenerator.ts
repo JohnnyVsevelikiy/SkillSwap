@@ -4,7 +4,8 @@ import {
   renderSkillSwapDbSchemaDataUrl,
   renderSmartMatchDiagramDataUrl,
 } from './skillswapDiagramRenderer';
-import logoCrestUrl from '../assets/images/university_logo_crest_1794471197356.jpg';
+
+const DEFAULT_CREST_URL = new URL('../assets/images/university_logo_crest_1794471197356.jpg', import.meta.url).href;
 
 const COLORS = {
   bg: 'FCFBFA',
@@ -219,7 +220,14 @@ function addCard(
   });
 }
 
-export async function createSkillSwapPresentation(): Promise<PptxGenJS> {
+export interface PresentationAssets {
+  crestDataUrl?: string | null;
+  dbSchemaUrl?: string;
+  smartMatchUrl?: string;
+  atomicFlowUrl?: string;
+}
+
+export async function createSkillSwapPresentation(assets?: PresentationAssets): Promise<PptxGenJS> {
   const pptx = new PptxGenJS();
   pptx.layout = 'LAYOUT_WIDE'; // 13.33 x 7.5 in
   pptx.author = 'SkillSwap Academia';
@@ -228,10 +236,10 @@ export async function createSkillSwapPresentation(): Promise<PptxGenJS> {
   pptx.title = 'Презентация проекта SkillSwap';
 
   const TOTAL_SLIDES = 12;
-  const crestDataUrl = await loadImageAsDataUrl(logoCrestUrl);
-  const dbSchemaUrl = renderSkillSwapDbSchemaDataUrl();
-  const smartMatchUrl = renderSmartMatchDiagramDataUrl();
-  const atomicFlowUrl = renderAtomicTimeFlowDataUrl();
+  const crestDataUrl = assets?.crestDataUrl !== undefined ? assets.crestDataUrl : await loadImageAsDataUrl(DEFAULT_CREST_URL);
+  const dbSchemaUrl = assets?.dbSchemaUrl ?? renderSkillSwapDbSchemaDataUrl();
+  const smartMatchUrl = assets?.smartMatchUrl ?? renderSmartMatchDiagramDataUrl();
+  const atomicFlowUrl = assets?.atomicFlowUrl ?? renderAtomicTimeFlowDataUrl();
 
   // =========================================================================
   // SLIDE 1: ТИТУЛЬНЫЙ СЛАЙД
